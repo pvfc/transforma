@@ -135,70 +135,9 @@
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <!-- Painel de Controles e Upload de Fotos (Para o Treinador / Usuário) -->
-                <div class="lg:col-span-5 bg-brand-card border border-brand-border rounded-2xl p-6 sm:p-8 shadow-xl">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-10 h-10 rounded-xl bg-brand-neon/10 text-brand-neon flex items-center justify-center">
-                            <i class="fa-solid fa-camera-rotate text-lg"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-bold text-lg text-white">Personalizar Comparativo</h3>
-                            <p class="text-xs text-zinc-400">Insira as 2 fotos do aluno para demonstrar</p>
-                        </div>
-                    </div>
-
-                    <div class="space-y-4 mt-6">
-                        <!-- Upload Foto ANTES -->
-                        <div>
-                            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">
-                                1. Foto "ANTES" (Início)
-                            </label>
-                            <label for="upload-before" class="flex items-center justify-between w-full px-4 py-3 bg-zinc-950 border border-dashed border-zinc-700 hover:border-brand-neon rounded-xl cursor-pointer transition-colors group">
-                                <span id="before-filename" class="text-sm text-zinc-300 truncate pr-2">Escolher imagem do Antes...</span>
-                                <span class="px-3 py-1.5 bg-zinc-800 group-hover:bg-brand-neon group-hover:text-zinc-950 text-xs font-semibold rounded-lg transition-colors shrink-0">
-                                    <i class="fa-solid fa-upload mr-1"></i> Subir Foto
-                                </span>
-                            </label>
-                            <input type="file" id="upload-before" accept="image/*" class="hidden">
-                        </div>
-
-                        <!-- Upload Foto DEPOIS -->
-                        <div>
-                            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">
-                                2. Foto "DEPOIS" (Resultado)
-                            </label>
-                            <label for="upload-after" class="flex items-center justify-between w-full px-4 py-3 bg-zinc-950 border border-dashed border-zinc-700 hover:border-brand-neon rounded-xl cursor-pointer transition-colors group">
-                                <span id="after-filename" class="text-sm text-zinc-300 truncate pr-2">Escolher imagem do Depois...</span>
-                                <span class="px-3 py-1.5 bg-zinc-800 group-hover:bg-brand-neon group-hover:text-zinc-950 text-xs font-semibold rounded-lg transition-colors shrink-0">
-                                    <i class="fa-solid fa-upload mr-1"></i> Subir Foto
-                                </span>
-                            </label>
-                            <input type="file" id="upload-after" accept="image/*" class="hidden">
-                        </div>
-
-                        <!-- Informações Editáveis do Aluno em Destaque -->
-                        <div class="grid grid-cols-2 gap-3 pt-2">
-                            <div>
-                                <label class="block text-xs text-zinc-400 mb-1">Nome / Caso</label>
-                                <input type="text" id="student-case-name" value="Aluno Lucas M." class="w-full px-3 py-2 bg-zinc-950 border border-zinc-800 rounded-xl text-sm text-white focus:outline-none focus:border-brand-neon">
-                            </div>
-                            <div>
-                                <label class="block text-xs text-zinc-400 mb-1">Tempo / Resultado</label>
-                                <input type="text" id="student-case-result" value="Projeto 60 Dias (-8kg)" class="w-full px-3 py-2 bg-zinc-950 border border-zinc-800 rounded-xl text-sm text-white focus:outline-none focus:border-brand-neon">
-                            </div>
-                        </div>
-
-                        <div class="pt-2 flex items-center justify-between">
-                            <button type="button" id="reset-photos-btn" class="text-xs text-zinc-400 hover:text-white underline transition-colors">
-                                Restaurar fotos de exemplo
-                            </button>
-                            <span class="text-xs text-brand-neon flex items-center gap-1">
-                                <i class="fa-solid fa-shield-halved"></i> Privacidade local (não salva em nuvem)
-                            </span>
-                        </div>
-                    </div>
-                </div>
-
+               
+                        
+                                                         
                 <!-- Container do Comparador Deslizante (Slider Antes e Depois) -->
                 <div class="lg:col-span-7">
                     <div class="relative rounded-2xl overflow-hidden border-2 border-zinc-800 shadow-2xl bg-zinc-900 select-none">
